@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Circuit pins around the chip -->
+  <g fill="#1CCF93">
+    <!-- Top pins -->
+    <rect x="18" y="4" width="3" height="10" rx="1.5"/>
+    <circle cx="19.5" cy="4" r="3"/>
+    <rect x="30.5" y="2" width="3" height="12" rx="1.5"/>
+    <circle cx="32" cy="2" r="3"/>
+    <rect x="43" y="4" width="3" height="10" rx="1.5"/>
+    <circle cx="44.5" cy="4" r="3"/>
+    <!-- Bottom pins -->
+    <rect x="18" y="50" width="3" height="10" rx="1.5"/>
+    <circle cx="19.5" cy="60" r="3"/>
+    <rect x="30.5" y="50" width="3" height="12" rx="1.5"/>
+    <circle cx="32" cy="62" r="3"/>
+    <rect x="43" y="50" width="3" height="10" rx="1.5"/>
+    <circle cx="44.5" cy="60" r="3"/>
+    <!-- Left pins -->
+    <rect x="4" y="18" width="10" height="3" rx="1.5"/>
+    <circle cx="4" cy="19.5" r="3"/>
+    <rect x="2" y="30.5" width="12" height="3" rx="1.5"/>
+    <circle cx="2" cy="32" r="3"/>
+    <rect x="4" y="43" width="10" height="3" rx="1.5"/>
+    <circle cx="4" cy="44.5" r="3"/>
+    <!-- Right pins -->
+    <rect x="50" y="18" width="10" height="3" rx="1.5"/>
+    <circle cx="60" cy="19.5" r="3"/>
+    <rect x="50" y="30.5" width="12" height="3" rx="1.5"/>
+    <circle cx="62" cy="32" r="3"/>
+    <rect x="50" y="43" width="10" height="3" rx="1.5"/>
+    <circle cx="60" cy="44.5" r="3"/>
+  </g>
+
+  <!-- Chip body: dark green rounded square with hollow center -->
+  <rect x="14" y="14" width="36" height="36" rx="5" ry="5" fill="none" stroke="#0A7B6B" stroke-width="4"/>
+
+  <!-- "AI" letters -->
+  <text x="32" y="41" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="20" fill="#1CCF93">AI</text>
+</svg>

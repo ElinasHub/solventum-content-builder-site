@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Solventum mark">
+  <rect width="64" height="64" fill="#01332B"/>
+  <!-- radiating lines fanning out from the bottom-left corner -->
+  <g stroke="#1CCF93" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <line x1="0" y1="64" x2="0"  y2="6"/>
+    <line x1="0" y1="64" x2="6"  y2="2"/>
+    <line x1="0" y1="64" x2="14" y2="0"/>
+    <line x1="0" y1="64" x2="22" y2="0"/>
+    <line x1="0" y1="64" x2="30" y2="2"/>
+    <line x1="0" y1="64" x2="38" y2="6"/>
+    <line x1="0" y1="64" x2="46" y2="12"/>
+    <line x1="0" y1="64" x2="52" y2="20"/>
+    <line x1="0" y1="64" x2="58" y2="30"/>
+    <line x1="0" y1="64" x2="62" y2="42"/>
+    <line x1="0" y1="64" x2="64" y2="56"/>
+  </g>
+  <!-- top accent stripe -->
+  <rect x="0" y="0" width="64" height="2" fill="#2FB8FF"/>
+</svg>

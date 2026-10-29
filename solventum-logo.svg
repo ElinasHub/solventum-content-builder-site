@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 140" role="img" aria-label="Solventum">
+  <!--
+    Solventum brand lockup:
+      - Left: circular ring “S” mark. The full ring is dark green (#002F26)
+        with a bright green arc (#00E676) overlaid on the lower-left,
+        matching the reference logo.
+      - Right: lowercase “solventum” wordmark in dark green (#002F26).
+  -->
+
+  <!-- Ring mark, centered around (75, 70), radius 55, stroke 14 -->
+  <g fill="none" stroke-width="14" stroke-linecap="round">
+    <!-- Full dark-green ring -->
+    <circle cx="75" cy="70" r="55" stroke="#002F26" />
+    <!-- Bright green highlight arc: lower-left portion of the ring -->
+    <path d="M 30 102
+             A 55 55 0 0 1 42 26"
+          stroke="#00E676" />
+    <!-- Inner “S” hook that ties the ring to itself (dark green) -->
+    <path d="M 42 26
+             C 60 22 88 30 88 50
+             C 88 68 62 72 62 90
+             C 62 106 82 112 108 104"
+          stroke="#002F26" />
+  </g>
+
+  <!-- Wordmark -->
+  <text
+    x="160"
+    y="96"
+    fill="#002F26"
+    font-family="Inter, 'Helvetica Neue', Arial, sans-serif"
+    font-size="84"
+    font-weight="700"
+    letter-spacing="-2"
+  >solventum</text>
+</svg>
